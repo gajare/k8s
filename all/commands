@@ -1,0 +1,7 @@
+ kubectl create -f simple_pod.yaml
+ kubectl get pods
+ kubectl get pods -o wide
+ minikube ssh
+ curl 10.244.0.3
+ kubectl logs nginx 
+ kubectl describe pod nginx
